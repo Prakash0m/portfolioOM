@@ -264,7 +264,7 @@ export const portfolioData: PortfolioData = {
     {
       title: "Performance House",
       subtitle: "Full E-Commerce Store & Supplements",
-      description: "Commercial e-commerce platform for fitness and nutritional supplements. Managed client requirements and coordinated with the technical team to build the product catalog, cart, checkout pipeline, inventory handling, and payment flow.",
+      description: "Commercial e-commerce platform for Yamaha motorcycle spare parts and service center. Managed client requirements and coordinated with the technical team to develop product catalog management, spare parts listings, shopping cart, checkout process, inventory management, online payment integration, and motorcycle service booking functionality.",
       tech: ["E-Commerce", "Web Development", "Cart & Checkout", "Inventory System", "Payment Flow", "Responsive UI"],
       link: "http://performancehouse.com.np/",
       category: "ecommerce",
